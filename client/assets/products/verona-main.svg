@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#9eaba3"/>
+  <rect x="260" y="360" width="680" height="90" rx="30" fill="#ebebec"/>
+  <rect x="360" y="450" width="42" height="220" fill="#2f2f32"/>
+  <rect x="798" y="450" width="42" height="220" fill="#2f2f32"/>
+  <text x="600" y="840" text-anchor="middle" font-size="58" font-family="Arial" fill="#2f2f32">Verona Table</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d9d0cb"/>
+      <stop offset="100%" stop-color="#9eaba3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect x="430" y="300" width="340" height="310" rx="30" fill="#ebebec"/>
+  <rect x="470" y="630" width="30" height="170" fill="#2f2f32"/>
+  <rect x="700" y="630" width="30" height="170" fill="#2f2f32"/>
+  <text x="600" y="840" text-anchor="middle" font-size="56" font-family="Arial" fill="#2f2f32">Windsor 1960</text>
+</svg>

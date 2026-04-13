@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#ebebec"/>
+  <rect x="330" y="260" width="540" height="430" rx="16" fill="#d9d0cb"/>
+  <rect x="370" y="310" width="460" height="150" fill="#cac4ce"/>
+  <rect x="370" y="500" width="460" height="150" fill="#cac4ce"/>
+  <circle cx="600" cy="385" r="11" fill="#2f2f32"/>
+  <circle cx="600" cy="575" r="11" fill="#2f2f32"/>
+  <text x="600" y="840" text-anchor="middle" font-size="54" font-family="Arial" fill="#2f2f32">Nordic Drawer</text>
+</svg>

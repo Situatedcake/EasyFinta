@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#ebebec"/>
+  <rect x="220" y="250" width="760" height="430" rx="26" fill="#cac4ce"/>
+  <rect x="300" y="330" width="240" height="270" fill="#d9d0cb"/>
+  <rect x="660" y="330" width="240" height="270" fill="#d9d0cb"/>
+  <rect x="560" y="320" width="80" height="300" fill="#9eaba3"/>
+  <text x="600" y="840" text-anchor="middle" font-size="52" font-family="Arial" fill="#2f2f32">Oak Heritage Side</text>
+</svg>

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "user_admin",
+    "name": "Admin EasyFinta",
+    "email": "admin@easyfinta.local",
+    "passwordHash": "admin123",
+    "isAdmin": true,
+    "createdAt": "2026-04-13T00:00:00.000Z"
+  },
+  {
+    "id": "user_1776094461825_47060",
+    "name": "Test",
+    "email": "test@test.com",
+    "passwordHash": "test123",
+    "isAdmin": false,
+    "createdAt": "2026-04-13T15:34:21.825Z"
+  },
+  {
+    "id": "user_1776095868797_60957",
+    "name": "Алиса",
+    "email": "alisa@easyfinta.local",
+    "passwordHash": "$2a$10$PLzC2W7wbLn95rF0tPEHnO.es0ZjPefUSUxfuG/sXgKAfz1MiInSu",
+    "isAdmin": false,
+    "createdAt": "2026-04-13T15:57:48.797Z"
+  }
+]

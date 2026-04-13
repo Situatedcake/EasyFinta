@@ -1,0 +1,80 @@
+[
+  {
+    "id": "product_101",
+    "title": "Кресло Windsor 1960",
+    "description": "Деревянное кресло в стиле mid-century. После аккуратной реставрации, устойчивое и удобное.",
+    "price": 12990,
+    "oldPrice": 16990,
+    "category": "Кресла",
+    "images": [
+      "/assets/products/windsor-main.svg",
+      "/assets/products/windsor-alt.svg"
+    ],
+    "createdAt": "2026-04-13T00:00:00.000Z"
+  },
+  {
+    "id": "product_102",
+    "title": "Буфет Oak Heritage",
+    "description": "Винтажный буфет из массива дуба. Хорошо подходит для гостиной и столовой.",
+    "price": 34900,
+    "oldPrice": 39900,
+    "category": "Хранение",
+    "images": [
+      "/assets/products/buffet-main.svg",
+      "/assets/products/buffet-alt.svg"
+    ],
+    "createdAt": "2026-04-13T00:00:00.000Z"
+  },
+  {
+    "id": "product_103",
+    "title": "Журнальный столик Verona",
+    "description": "Компактный столик с мягкими линиями. Натуральное покрытие и металлические ножки.",
+    "price": 11400,
+    "oldPrice": 13900,
+    "category": "Столы",
+    "images": [
+      "/assets/products/verona-main.svg",
+      "/assets/products/verona-alt.svg"
+    ],
+    "createdAt": "2026-04-13T00:00:00.000Z"
+  },
+  {
+    "id": "product_104",
+    "title": "Тумба Nordic Drawer",
+    "description": "Тумба с двумя ящиками и винтажной фурнитурой. Подходит для спальни и прихожей.",
+    "price": 9800,
+    "oldPrice": 11700,
+    "category": "Хранение",
+    "images": [
+      "/assets/products/nordic-main.svg",
+      "/assets/products/nordic-alt.svg"
+    ],
+    "createdAt": "2026-04-13T00:00:00.000Z"
+  },
+  {
+    "id": "product_105",
+    "title": "Стул Bistro Classic",
+    "description": "Легкий деревянный стул с изогнутой спинкой. Хороший вариант для кухни или кафе.",
+    "price": 5900,
+    "oldPrice": 7600,
+    "category": "Стулья",
+    "images": [
+      "/assets/products/bistro-main.svg",
+      "/assets/products/bistro-alt.svg"
+    ],
+    "createdAt": "2026-04-13T00:00:00.000Z"
+  },
+  {
+    "id": "product_106",
+    "title": "Консоль Maple Line",
+    "description": "Узкая консоль для коридора или гостиной. Шпон клена и лаконичный дизайн.",
+    "price": 16700,
+    "oldPrice": 19200,
+    "category": "Столы",
+    "images": [
+      "/assets/products/maple-main.svg",
+      "/assets/products/maple-alt.svg"
+    ],
+    "createdAt": "2026-04-13T00:00:00.000Z"
+  }
+]

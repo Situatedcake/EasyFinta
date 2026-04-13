@@ -1,0 +1,94 @@
+[
+  {
+    "id": "order_1776091644046_72848",
+    "userId": "user_1776091644002_34354",
+    "items": [
+      {
+        "productId": "product_101",
+        "title": "Кресло Windsor 1960",
+        "price": 12990,
+        "quantity": 2
+      }
+    ],
+    "total": 25980,
+    "address": "Test street 1",
+    "status": "создано",
+    "createdAt": "2026-04-13T14:47:24.046Z"
+  },
+  {
+    "id": "order_1776092222302_40769",
+    "userId": "user_admin",
+    "items": [
+      {
+        "productId": "product_101",
+        "title": "Кресло Windsor 1960",
+        "price": 12990,
+        "quantity": 2
+      },
+      {
+        "productId": "product_102",
+        "title": "Буфет Oak Heritage",
+        "price": 34900,
+        "quantity": 1
+      }
+    ],
+    "total": 60880,
+    "address": "дом 673 по улице хуй соси",
+    "status": "в сборке",
+    "createdAt": "2026-04-13T14:57:02.302Z"
+  },
+  {
+    "id": "order_1776095577027_8723",
+    "userId": "user_admin",
+    "items": [
+      {
+        "productId": "product_101",
+        "title": "Кресло Windsor 1960",
+        "price": 12990,
+        "quantity": 1
+      },
+      {
+        "productId": "product_104",
+        "title": "Тумба Nordic Drawer",
+        "price": 9800,
+        "quantity": 1
+      }
+    ],
+    "total": 22790,
+    "address": "Город Кем, улица,Ээээ где то на ФПК",
+    "status": "в пути",
+    "createdAt": "2026-04-13T15:52:57.027Z"
+  },
+  {
+    "id": "order_1776095893539_92364",
+    "userId": "user_1776094461825_47060",
+    "items": [
+      {
+        "productId": "product_101",
+        "title": "Кресло Windsor 1960",
+        "price": 12990,
+        "quantity": 8
+      }
+    ],
+    "total": 103920,
+    "address": "???????? ????? 1",
+    "status": "в пути",
+    "createdAt": "2026-04-13T15:58:13.539Z"
+  },
+  {
+    "id": "order_1776095938872_61547",
+    "userId": "user_1776094461825_47060",
+    "items": [
+      {
+        "productId": "product_101",
+        "title": "Кресло Windsor 1960",
+        "price": 12990,
+        "quantity": 1
+      }
+    ],
+    "total": 12990,
+    "address": "Test Address 2",
+    "status": "завершен",
+    "createdAt": "2026-04-13T15:58:58.872Z"
+  }
+]

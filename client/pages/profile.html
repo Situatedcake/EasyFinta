@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EasyFinta - Профиль</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/index.html">EasyFinta</a>
+        <nav class="nav">
+          <a class="nav-link" href="/index.html">Каталог</a>
+          <a class="nav-link" href="/pages/cart.html">Корзина</a>
+          <div id="guestLinks" class="nav">
+            <a class="nav-link" href="/pages/login.html">Вход</a>
+            <a class="nav-link" href="/pages/register.html">Регистрация</a>
+          </div>
+          <div id="userLinks" class="nav hidden">
+            <a class="nav-link" href="/pages/profile.html" id="userName">Профиль</a>
+            <a class="nav-link hidden" href="/pages/admin.html" id="adminLink">Админ</a>
+            <button class="btn secondary" id="logoutBtn">Выйти</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container centered-page profile-page">
+        <h1 class="section-title">Профиль</h1>
+        <div id="message" class="notice hidden"></div>
+
+        <section class="panel">
+          <h3>Данные пользователя</h3>
+          <div id="profileBox"></div>
+          <form id="profileForm" class="form-row">
+            <input name="name" type="text" placeholder="Новое имя" required />
+            <button class="btn" type="submit">Сохранить</button>
+          </form>
+        </section>
+
+        <section class="panel">
+          <h3>Мои заказы</h3>
+          <div id="ordersBox"></div>
+        </section>
+      </div>
+    </main>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/main.js"></script>
+    <script src="/js/profile.js"></script>
+  </body>
+</html>
