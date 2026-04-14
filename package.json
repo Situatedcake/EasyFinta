@@ -1,7 +1,7 @@
 {
   "name": "easyfinta",
   "version": "1.0.0",
-  "description": "Учебный проект: сервис по продаже винтажной мебели",
+  "description": "Учебный проект: сервис по продаже мебели",
   "main": "server/index.js",
   "scripts": {
     "start": "node server/index.js",
